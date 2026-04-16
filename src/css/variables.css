@@ -1,0 +1,50 @@
+:root {
+  /* Purple Shades */
+  --purple-60: #703bf7;
+  --purple-65: #8254f8;
+  --purple-70: #946cf9;
+  --purple-75: #a685fa;
+  --purple-90: #dbcefd;
+  --purple-95: #ede7fe;
+  --purple-97: #f4f0fe;
+  --purple-99: #fbfaff;
+
+  /* White Shades */
+  --white-90: #e4e4e7;
+  --white-95: #f1f1f3;
+  --white-97: #f7f7f8;
+  --white-99: #fcfcfd;
+
+  /* Grey Shades */
+  --grey-08: #141414;
+  --grey-10: #1a1a1a;
+  --grey-15: #262626;
+  --grey-20: #333333;
+  --grey-30: #4d4d4d;
+  --grey-40: #666666;
+  --grey-50: #808080;
+  --grey-60: #999999;
+
+  /* Absolute Colors */
+  --black: #000000;
+  --white: #ffffff;
+
+  --star-color: #ffe500;
+
+  /* border Colors */
+  --border-color-main: var(--grey-15);
+
+  --line-height: 1.5;
+
+  --facts-font-size: 40px;
+
+  --font-size: 18px;
+
+  --heading-5-size: 20px;
+
+  --heading-3-size: 24px;
+  --heading-2-size: 48px;
+  --heading-1-size: 60px;
+
+  --heading-1-line-height: 1.2;
+}

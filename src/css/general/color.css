@@ -1,0 +1,134 @@
+.purple60 {
+  color: var(--purple-60);
+}
+.purple60-bg {
+  background-color: var(--purple-60);
+}
+
+.purple65 {
+  color: var(--purple-65);
+}
+.purple65-bg {
+  background-color: var(--purple-65);
+}
+.purple70 {
+  color: var(--purple-70);
+}
+.purple70-bg {
+  background-color: var(--purple-70);
+}
+
+.purple75 {
+  color: var(--purple-75);
+}
+.purple75-bg {
+  background-color: var(--purple-75);
+}
+.purple90 {
+  color: var(--purple-90);
+}
+.purple90-bg {
+  background-color: var(--purple-90);
+}
+.purple95 {
+  color: var(--purple-95);
+}
+.purple95-bg {
+  background-color: var(--purple-95);
+}
+.purple97 {
+  color: var(--purple-97);
+}
+.purple97-bg {
+  background-color: var(--purple-97);
+}
+.purple99 {
+  color: var(--purple-99);
+}
+.purple99-bg {
+  background-color: var(--purple-99);
+}
+.whiteshade90 {
+  color: var(--white-90);
+}
+.whiteshade90-bg {
+  background-color: var(--white-90);
+}
+.whiteshade95 {
+  color: var(--white-90);
+}
+.whiteshade95-bg {
+  background-color: var(--white-95);
+}
+
+.whiteshade97 {
+  color: var(--white-97);
+}
+.whiteshade97-bg {
+  background-color: var(--white-97);
+}
+.whiteshade99 {
+  color: var(--white-90);
+}
+.whiteshade99-bg {
+  background-color: var(--white-99);
+}
+
+.greyshade08 {
+  color: var(--grey-08);
+}
+.greyshade08-bg {
+  background-color: var(--grey-08);
+}
+.greyshade10 {
+  color: var(--grey-10);
+}
+.greyshade10-bg {
+  background-color: var(--grey-10);
+}
+.greyshade15 {
+  color: var(--grey-15);
+}
+.greyshade15-bg {
+  background-color: var(--grey-15);
+}
+.greyshade20 {
+  color: var(--grey-30);
+}
+.greyshade20-bg {
+  background-color: var(--grey-30);
+}
+.greyshade0 {
+  color: var(--grey-30);
+}
+.greyshade30-bg {
+  background-color: var(--grey-30);
+}
+.greyshade50 {
+  color: var(--grey-50);
+}
+.greyshade50-bg {
+  background-color: var(--grey-50);
+}
+
+.greyshade60 {
+  color: var(--grey-60);
+}
+.greyshade60-bg {
+  background-color: var(--grey-60);
+}
+
+.black {
+  color: var(--black);
+}
+.black-bg {
+  background-color: var(--black);
+}
+
+.white {
+  color: var(--white);
+}
+
+.white-bg {
+  background-color: var(--white);
+}

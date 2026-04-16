@@ -1,0 +1,8 @@
+:root {
+  --layout-padding-x: 162px;
+}
+
+.container {
+  margin-block: 150px;
+  margin-inline: var(--layout-padding-x);
+}

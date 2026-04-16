@@ -1,0 +1,34 @@
+<input
+  type="{{type}}"
+  name="{{name}}"
+  id="{{id}}"
+  placeholder="{{placeholder}}"
+  value="{{value}}"
+  class="input
+    {{#if error}}input--error{{/if}}
+    {{#if large}}input--large{{/if}}
+    {{#if small}}input--small{{/if}}
+    {{#if disabled}}input--disabled{{/if}}"
+  {{#if disabled}}disabled{{/if}}
+>
+
+<select
+  name="{{name}}"
+  id="{{id}}"
+  class="select
+    {{#if error}}select--error{{/if}}
+    {{#if large}}select--large{{/if}}"
+>
+  {{#each options}}
+    <option value="{{this}}" {{#ifEquals ../selected this}}selected{{/ifEquals}}>{{this}}</option>
+  {{/each}}
+</select>
+
+<textarea
+  name="{{name}}"
+  id="{{id}}"
+  placeholder="{{placeholder}}"
+  class="textarea
+    {{#if error}}textarea--error{{/if}}
+    {{#if large}}textarea--large{{/if}}"
+>{{value}}</textarea>

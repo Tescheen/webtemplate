@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>formular</title>
+  </head>
+
+  <body>
+    <div class="formular">
+      <div class="formular__row">
+        <div class="formular__text">
+          <p>First Name</p>
+          <input type="text" placeholder="Enter your Fist Name" />
+        </div>
+        <div class="formular__text">
+          <p>Last Name</p>
+          <input type="text" placeholder="Enter your Last Name" />
+        </div>
+        <div class="formular__text">
+          <p>Email</p>
+          <input type="email" placeholder="Enter your Email" />
+        </div>
+        <div class="formular__text">
+          <p>Phone</p>
+          <input type="text" placeholder="Enter your Phone Number" />
+        </div>
+      </div>
+
+      <div class="formular__row">
+        <div class="formular__text">
+          <p>Preferred Location</p>
+          <select name="Select Location" id="location-select">
+            <option value="">Select Location</option>
+            <option value="new york">New York</option>
+            <option value="sydney">Sydney</option>
+            <option value="berlin">Berlin</option>
+            <option value="barcelona">Barcelona</option>
+            <option value="hamburg">Hamburg</option>
+          </select>
+        </div>
+
+        <div class="formular__text">
+          <p>Property Type</p>
+          <select name="Select Property Type" id="property-select">
+            <option value="">Select Property Type</option>
+            <option value="loft">Loft</option>
+            <option value="house">House</option>
+            <option value="appartment">Appartement</option>
+            <option value="villa">Villa</option>
+            <option value="beach house">Beach House</option>
+          </select>
+        </div>
+
+        <div class="formular__text">
+          <p>No. of Bathrooms</p>
+          <select name="Select Bathroom" id="bathroom-select">
+            <option value="">Select no. of Bathrooms</option>
+            <option value="0">0</option>
+            <option value="5">5</option>
+            <option value="2">2</option>
+            <option value="1">1</option>
+            <option value="20">20</option>
+          </select>
+        </div>
+        <div class="formular__text">
+          <p>No. of Bedrooms</p>
+          <select name="Select bedroom" id="bedroom-select">
+            <option value="">Select no. of Bedroom</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="1">1</option>
+            <option value="7">7</option>
+            <option value="2">2</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="formular__budget">
+        <div class="formular__text">
+          <p>Budget</p>
+          <select name="Select Budget" id="budget-select">
+            <option value="">Select Budget</option>
+            <option value="poor">poor</option>
+            <option value="small">small</option>
+            <option value="high income">high income</option>
+            <option value="rich">rich</option>
+            <option value="very rich">very rich</option>
+          </select>
+        </div>
+
+        <div class="formular__radio-field">
+          <p>Preferred Contact Method</p>
+          <div class="formular__contact-group">
+            <label>
+              <svg width="21" height="22" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M0 3.5C0 1.84315 1.34315 0.5 3 0.5H4.37163C5.232 0.5 5.98197 1.08556 6.19064 1.92025L7.29644 6.34343C7.47941 7.0753 7.20594 7.84555 6.60242 8.29818L5.3088 9.2684C5.17447 9.36915 5.14527 9.51668 5.183 9.61969C6.31851 12.7195 8.78051 15.1815 11.8803 16.317C11.9833 16.3547 12.1309 16.3255 12.2316 16.1912L13.2018 14.8976C13.6545 14.2941 14.4247 14.0206 15.1566 14.2036L19.5798 15.3094C20.4144 15.518 21 16.268 21 17.1284V18.5C21 20.1569 19.6569 21.5 18 21.5H15.75C7.05151 21.5 0 14.4485 0 5.75V3.5Z"
+                  fill="white"
+                />
+              </svg>
+
+              <input type="tel" placeholder="Enter your number" />
+
+              <input type="radio" name="contactMethod" value="phone" />
+            </label>
+
+            <label>
+              <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M1.75 8.6691V17.25C1.75 18.9069 3.09315 20.25 4.75 20.25H19.75C21.4069 20.25 22.75 18.9069 22.75 17.25V8.6691L13.8223 14.1631C12.8581 14.7564 11.6419 14.7564 10.6777 14.1631L1.75 8.6691Z"
+                  fill="white"
+                />
+                <path
+                  d="M22.75 6.90783V6.75C22.75 5.09315 21.4069 3.75 19.75 3.75H4.75C3.09315 3.75 1.75 5.09315 1.75 6.75V6.90783L11.4639 12.8856C11.946 13.1823 12.554 13.1823 13.0361 12.8856L22.75 6.90783Z"
+                  fill="white"
+                />
+              </svg>
+
+              <input type="email" placeholder="Enter your Email" />
+
+              <input type="radio" name="contactMethod" value="email" />
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="formular__contact-row">
+        <div class="formular__text">
+          <p>Message</p>
+          <label for="message"></label>
+          <textarea id="message" placeholder="Enter your Message here."></textarea>
+        </div>
+      </div>
+
+      <div class="formular__footer">
+        <label>
+          <input type="checkbox" name="privacy" value="accepted" />
+          <p>I agree with<a href="#">Terms of Use </a><span>and</span><a href="#"> Privacy Policy</a></p>
+        </label>
+
+        <button class="button button--secondary formular__button">button-secondary</button>
+      </div>
+    </div>
+  </body>
+</html>

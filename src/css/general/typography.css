@@ -1,0 +1,60 @@
+.regular {
+  font-weight: 400;
+}
+.medium {
+  font-weight: 500;
+}
+.semiBold {
+  font-weight: 600;
+}
+.bold {
+  font-weight: 700;
+}
+h1,
+h2,
+h3,
+h5 {
+  font-weight: 600;
+  color: var(--white);
+}
+h2,
+h3,
+h4,
+h5,
+p {
+  line-height: var(--line-height);
+}
+
+h1 {
+  font-size: var(--heading-1-size);
+  line-height: var(--heading-1-line-height);
+}
+
+h2 {
+  font-size: var(--heading-2-size);
+}
+
+h3 {
+  font-size: var(--heading-3-size);
+}
+h4 {
+  font-size: var(--facts-font-size);
+  color: var(--facts-font-color);
+}
+h5 {
+  font-size: var(--heading-5-size);
+}
+p {
+  font-size: var(--font-size);
+  color: var(--grey-60);
+}
+
+a {
+  color: var(--white);
+  transition: color 0.3s ease;
+  text-decoration: underline;
+  &:hover {
+    color: var(--purple-70);
+    text-shadow: 0px 6px 10px rgba(112, 59, 247, 0.7);
+  }
+}

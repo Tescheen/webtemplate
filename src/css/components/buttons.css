@@ -1,0 +1,142 @@
+:root {
+  --button-primary-color: var(--grey-10);
+  --button-secondary-color: var(--purple-60);
+  --button-line-height: var(--line-height);
+  --button-font-size: var(--font-size);
+  --button-font-color: var(--white);
+  --button-hover-color: var(--purple-70);
+}
+
+.button {
+  line-height: var(--button-line-height);
+  font-size: var(--button-font-size);
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: center;
+  color: var(--button-font-color);
+  padding: 17px 22px;
+  &:hover {
+    background-color: var(--button-hover-color);
+    box-shadow: 0px 8px 15px rgba(112, 59, 247, 0.9);
+    color: var(--black);
+  }
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+    background-color: var(--grey-20);
+    border-color: var(--grey-30);
+    color: var(--grey-60);
+  }
+}
+
+.button--primary {
+  background-color: var(--button-primary-color);
+}
+.button--small-default {
+  padding: 15.5px;
+}
+
+.button--secondary {
+  background-color: var(--button-secondary-color);
+  border: none;
+  padding: 18px;
+}
+
+.button--small {
+  padding: 16.5px;
+}
+.button--primary,
+.button-header,
+.active {
+  border: 1px solid var(--border-color-main);
+}
+
+/* state header buttom and active nav link */
+.button-header,
+.active {
+  background-color: var(--grey-08);
+}
+
+.button--icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 10px;
+  border-radius: 75%;
+  svg {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+.button--text-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.button--arrow {
+  position: relative;
+  display: inline-block;
+
+  aspect-ratio: 1 / 1;
+  border-radius: 69px;
+  padding: 28px;
+  svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 18px;
+    height: 21px;
+    transform: translate(-50%, -50%);
+  }
+}
+.button--social {
+  position: relative;
+  display: inline-block;
+  aspect-ratio: 1 / 1;
+  background-color: var(--grey-08);
+  border-radius: 58px;
+  padding: 26px;
+  border: none;
+  svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+  }
+}
+
+.button--twitter {
+  svg {
+    width: 20px;
+    height: 16.28px;
+  }
+}
+
+.button--facebook {
+  svg {
+    width: 12.47px;
+    height: 24px;
+  }
+}
+
+.button--linkedin {
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.button--youtube {
+  svg {
+    width: 22px;
+    height: 15.5px;
+  }
+}

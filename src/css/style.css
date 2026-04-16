@@ -1,0 +1,30 @@
+/* config */
+@import url("./variables.css");
+@import url("./general/font.css");
+@import url("./general/color.css");
+@import url("/styleguide/styleguide.css");
+
+/* global */
+@import url("./general/reset.css");
+@import url("./general/layout.css");
+@import url("./general/typography.css");
+@import url("./general/base.css");
+
+/* components */
+@import url("./components/navigation.css");
+@import url("./components/buttons.css");
+@import url("./components/header.css");
+@import url("./components/annoucement.css");
+@import url("./components/facts.css");
+@import url("./components/circulartext-svg.css");
+@import url("./components/panel.css");
+@import url("./components/stage.css");
+@import url("./components/circulartext.css");
+@import url("./components/diamond.css");
+@import url("./components/carousel.css");
+@import url("./components/component-headline.css");
+@import url("./components/tag.css");
+@import url("./components/info-card.css");
+@import url("./components/footer.css");
+
+@import url("./components/formular.css");

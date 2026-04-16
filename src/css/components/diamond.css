@@ -1,0 +1,142 @@
+.diamond {
+  display: flex;
+  align-items: center;
+}
+
+.diamond__big {
+  position: relative;
+  width: 60px;
+  height: 60px;
+}
+
+.diamond__big-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+}
+.diamond__middle {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  margin-left: -15px;
+}
+
+.diamond__middle-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  position: absolute;
+}
+.diamond__small {
+  position: relative;
+  width: 16.8px;
+  height: 16.8px;
+}
+
+.diamond__small-circle {
+  width: 8.4px;
+  height: 8.4px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.diamond__center {
+  background-color: var(--grey-40);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.diamond__center-middle,
+.diamond__center-small {
+  background-color: var(--grey-20);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.diamond__top,
+.diamond__bottom,
+.diamond__left,
+.diamond__right {
+  background-color: var(--grey-08);
+}
+.diamond__middle-top,
+.diamond__middle-bottom,
+.diamond__middle-left,
+.diamond__middle-right {
+  background-color: var(--grey-08);
+}
+.diamond__top {
+  position: absolute;
+  top: 0;
+  left: 75%;
+  transform: translateX(-50%);
+}
+.diamond__bottom {
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  transform: translateX(-50%);
+}
+.diamond__left {
+  position: absolute;
+  left: 0;
+  top: 25%;
+  transform: translateY(-50%);
+}
+.diamond__right {
+  position: absolute;
+  right: 0;
+  top: 75%;
+  transform: translateY(-50%);
+}
+.diamond__middle-top {
+  position: absolute;
+  top: 0;
+  left: 75%;
+  transform: translateX(-50%);
+}
+.diamond__middle-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  transform: translateX(-50%);
+}
+.diamond__middle-left {
+  position: absolute;
+  left: 0;
+  top: 25%;
+  transform: translateY(-50%);
+}
+.diamond__middle-right {
+  right: 0;
+  top: 75%;
+  transform: translateY(-50%);
+}
+.diamond__small-top,
+.diamond__small-bottom,
+.diamond__small-left,
+.diamond__small-right {
+  background-color: var(--grey-08);
+}
+.diamond__small-top {
+  top: 0;
+  left: 75%;
+  transform: translateX(-50%);
+}
+.diamond__small-bottom {
+  bottom: 0;
+  left: 25%;
+  transform: translateX(-50%);
+}
+.diamond__small-left {
+  left: 0;
+  top: 25%;
+  transform: translateY(-50%);
+}
+.diamond__small-right {
+  right: 0;
+  top: 75%;
+  transform: translateY(-50%);
+}

@@ -1,0 +1,49 @@
+.component-headline {
+  position: relative;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  row-gap: 20px;
+  column-gap: 200px;
+  padding: 0 var(--layout-padding-x);
+
+  background-color: var(--grey-08);
+  border-radius: 12px;
+  margin-top: 150px;
+}
+
+.component-headline__text {
+  flex: 1;
+  gap: 14px;
+}
+
+.component-headline__heading {
+  h2 {
+    max-width: 1200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.component-headline__subtext {
+  p {
+    margin-top: 14px;
+    max-width: 1200px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+}
+.component-headline__button {
+  margin-top: 77px;
+}
+
+.component-headline__diamond {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: -15%;
+  left: 9.5%;
+}

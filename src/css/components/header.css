@@ -1,0 +1,12 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--grey-10);
+  border-bottom: 1px solid var(--grey-15);
+  padding: 17.5px var(--layout-padding-x);
+}
+.header__logo img {
+  width: 160px;
+  height: 48px;
+}

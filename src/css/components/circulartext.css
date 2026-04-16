@@ -1,0 +1,158 @@
+.circulartext {
+  position: relative;
+  width: 175px;
+  height: 175px;
+  animation: rotatecirculartext 50s linear infinite;
+
+  border-radius: 50%;
+  span {
+    position: absolute;
+    left: 49%;
+    top: 44%;
+
+    transform-origin: center;
+    font-size: 15px;
+    color: var(--white);
+    z-index: 15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+.circulartext__char {
+  position: absolute;
+  transform: rotate(calc(var(--i) * 12deg)) translateY(-66px);
+  color: var(--white);
+  font-family: "Urbanist", sans-serif;
+  font-weight: 600;
+}
+
+.circulartext__i0 {
+  --i: 0;
+}
+.circulartext__i1 {
+  --i: 1;
+}
+.circulartext__i2 {
+  --i: 2;
+}
+.circulartext__i3 {
+  --i: 3;
+}
+.circulartext__i4 {
+  --i: 4;
+}
+.circulartext__i5 {
+  --i: 5;
+}
+.circulartext__i6 {
+  --i: 6;
+}
+.circulartext__i7 {
+  --i: 7;
+}
+.circulartext__i8 {
+  --i: 8;
+}
+.circulartext__i9 {
+  --i: 9;
+}
+.circulartext__i10 {
+  --i: 10;
+}
+.circulartext__i11 {
+  --i: 11;
+}
+.circulartext__i12 {
+  --i: 12;
+}
+.circulartext__i13 {
+  --i: 13;
+}
+.circulartext__i14 {
+  --i: 14;
+}
+.circulartext__i15 {
+  --i: 15;
+}
+.circulartext__i16 {
+  --i: 16;
+}
+.circulartext__i17 {
+  --i: 17;
+}
+.circulartext__i18 {
+  --i: 18;
+}
+.circulartext__i19 {
+  --i: 19;
+}
+.circulartext__i20 {
+  --i: 20;
+}
+.circulartext__i21 {
+  --i: 21;
+}
+.circulartext__i22 {
+  --i: 22;
+}
+.circulartext__i23 {
+  --i: 23;
+}
+.circulartext__i24 {
+  --i: 24;
+}
+.circulartext__i25 {
+  --i: 25;
+}
+.circulartext__i26 {
+  --i: 26;
+}
+.circulartext__i27 {
+  --i: 27;
+}
+.circulartext__i28 {
+  --i: 28;
+}
+
+.circulartext__circulartext-wrapper {
+  position: relative;
+  width: 175px;
+  height: 175px;
+}
+
+.circulartext__outer-circle {
+  position: absolute;
+  left: 51%;
+  top: 50%;
+  width: 175px;
+  height: 175px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 2px solid var(--grey-15);
+  background-color: var(--grey-08);
+}
+
+.circulartext__inner-circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 2px solid var(--grey-20);
+  background-color: var(--grey-10);
+  svg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes rotatecirculartext {
+  to {
+    transform: rotate(360deg);
+  }
+}

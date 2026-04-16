@@ -1,0 +1,110 @@
+
+<button class="
+button 
+ 
+    {{#unless secondary}}
+    {{#unless social}}
+    {{#unless icon}}
+        button--primary
+    {{/unless}}
+    {{/unless}}
+    {{/unless}}
+    
+    {{#if secondary}}
+        button--secondary
+    {{/if}}
+
+    {{#if small}}
+        button--small-default
+    {{/if}}
+  
+    {{#if secondary}}
+        button--secondary
+    {{/if}}
+ 
+    {{#if small}}
+        button--small-default
+    {{/if}}
+
+    {{#if small-default}}
+        button--secondary
+        button--small
+    {{/if}}
+
+    
+    {{#if close}}
+        button--round
+        button--icon
+    {{/if}}
+
+    {{#if arrow-right}}
+        button--arrow
+    {{/if}}
+
+    {{#if arrow-left}}
+        button--arrow
+    {{/if}}
+
+    
+    {{#if twitter}}
+        button--social
+        button--twitter
+    {{/if}}
+
+    {{#if facebook}}
+        button--social
+        button--facebook
+    {{/if}}
+    
+    {{#if linkedin}}
+        button--social
+        button--linkedin
+    {{/if}}
+
+    {{#if youtube}}
+        button--social
+        button--youtube
+    {{/if}}
+
+    "{{#if disabled}} disabled {{/if}}>
+    {{text}} 
+
+    {{#if close}}
+        {{> close-svg }}
+    {{/if}}
+
+    {{#if arrow-left}}
+        {{> arrow-left-svg }}
+    {{/if}}
+
+    {{#if arrow-right}}
+        {{> arrow-right-svg }}
+    {{/if}}
+   
+    {{#if twitter}}
+        {{> twitter-svg }}
+    {{/if}}
+
+    {{#if facebook}}
+        {{> facebook-svg }}
+    {{/if}}
+
+    {{#if linkedin}}
+        {{> linkedin-svg }}
+    {{/if}}
+     
+    {{#if youtube}}
+        {{> youtube-svg }}
+    {{/if}}
+
+</button>
+
+
+
+     
+
+
+
+
+
+

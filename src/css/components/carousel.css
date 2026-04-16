@@ -1,0 +1,25 @@
+.carousel {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px var(--layout-padding-x);
+}
+.carousel__border {
+  border-top: 1px solid var(--border-color-main);
+  margin: 0 var(--layout-padding-x);
+}
+
+.carousel__button {
+  display: flex;
+  gap: 10px;
+}
+.carousel__zahl {
+  font-family: 500;
+  font-size: var(-heading-5-size);
+  line-height: var(line-height);
+}
+.carousel__zahl--active {
+  color: var(--white);
+}
+.carousel__zahl--not-active {
+  color: var(--grey-60);
+}
